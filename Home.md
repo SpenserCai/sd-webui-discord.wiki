@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SpenserCai/sd-webui-discord/main/res/wrapper.png" width="40%" />
+  <img src="https://raw.githubusercontent.com/SpenserCai/sd-webui-discord/main/res/wrapper.png" width="50%" />
 </div
 <br />
 
