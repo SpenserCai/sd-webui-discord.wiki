@@ -23,73 +23,13 @@ Create a bot account on Discord and get the token. [How To Create Discord App](h
 
 ## Using Release Version
 
-1. Download [lastest](https://github.com/SpenserCai/sd-webui-discord/releases/latest) version
-2. Configuration and Startup
+Download [lastest](https://github.com/SpenserCai/sd-webui-discord/releases/latest) version
 ```bash
 tar -zxvf sd-webui-discord-release-v*.tar.gz # unzip the release package
 cd sd-webui-discord-release-v*/release/
 ```
-Edit the `config.json` file and fill in the token and other information.
-```json
-{
-    "sd_webui":{
-        "servers":[
-            {
-                "name":"webui-1",
-                "host":"127.0.0.1:7860",
-                "max_concurrent":5,
-                "max_queue":100,
-                "max_vram":"20G"
-            }
-        ]
-    },
-    "discord":{
-        "token":"<your token here>",
-        "server_id":"<your servers id here if empty all servers>"
-    }
-}
-```
-If you want set default value with sd-webui
-```json
-{
-    "sd_webui":{
-        "servers":[...],
-        "default_setting": {
-            "cfg_scale": 8,
-            "negative_prompt": "bad,text,watermask",
-            "height":1024,
-            "width":1024,
-            "steps":32,
-            "sampler":"Euler",
-            "sd_model_checkpoint":"sd_xl_base_1.0.safetensors [31e35c80fc]"
-        }
-    }
-    ...
-}
-```
-If you want to enable the User Center
-```json
-{
-  ...
-  "user_center":{
-        "enable":false,
-        "db_config":{
-            "type":"sqlite", // support mysql and sqlite
-            "dsn":"./user_center.db"
-        }
-  }
-  ...
-}
-```
-If you want disable return info in img2img and txt2img
-```json
-{
-  ...
-  "disable_return_gen_info":true
-  ...
-}
-```
-Start The Bot
+Configuration see [here](https://github.com/SpenserCai/sd-webui-discord/wiki/Configuration)
+
 ```bash
 # if you can't connect discord,you need use proxy and run this command:
 # export https_proxy=http://127.0.0.1:8888;export http_proxy=http://127.0.0.1:8888;
