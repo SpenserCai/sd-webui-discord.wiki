@@ -1,4 +1,52 @@
+The following is the complete configuration file template:
+```json
+{
+    "sd_webui":{
+        "servers":[
+            {
+                "name":"webui-1",
+                "host":"127.0.0.1:7860",
+                "max_concurrent":5,
+                "max_queue":100,
+                "max_vram":"20G"
+            }
+        ],
+        "default_setting":{}
+    },
+    "discord":{
+        "token":"<your token here>",
+        "server_id":"<your servers id here if empty all servers>"
+    },
+    "user_center":{
+        "enable":false,
+        "db_config":{
+            "type":"sqlite",
+            "dsn":"./user_center.db"
+        }
+    },
+    "disable_return_gen_info":false
+}
+```
 ## Backend
+Set them in `config["sd-webui"]["servers"]`:
+```json
+[
+    {
+        "name":"webui-1",
+        "host":"127.0.0.1:7860",
+        "max_concurrent":5,
+        "max_queue":100,
+        "max_vram":"20G"
+    }
+]
+```
+| Key             | Description                                                         |
+|-----------------|---------------------------------------------------------------------|
+| `name`          | Node name                                                           |
+| `host`          | Stable-diffusion-webui's host                                       |
+| `max_concurrent`| Maximum number of parallelism, exceeding which will enter the queue |
+| `max_queue`     | Maximum queuing queue                                               |
+| `max_vram`      | Maximum graphics memory, exceeding which will enter the queue       |
 
 ## Discord App
 
