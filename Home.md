@@ -18,6 +18,5 @@
   - [Discord App](https://github.com/SpenserCai/sd-webui-discord/wiki/Configuration#discord-app)
   - [Default Setting](https://github.com/SpenserCai/sd-webui-discord/wiki/Configuration#default-setting)
   - [User Center](https://github.com/SpenserCai/sd-webui-discord/wiki/Configuration#user-center)
-  - [Other](https://github.com/SpenserCai/sd-webui-discord/wiki/Configuration#other)
 - [Commands](https://github.com/SpenserCai/sd-webui-discord/wiki/Commands)
 - [Contributing](https://github.com/SpenserCai/sd-webui-discord/wiki/Contributing)
