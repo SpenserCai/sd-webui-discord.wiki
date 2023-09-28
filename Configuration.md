@@ -90,6 +90,7 @@ Set them in `config["user_center"]`
 ```json
 {
     "enable":true,
+    "must_register":false,
     "db_config":{
         "type":"sqlite",
         "dsn":"./user_center.db"
@@ -101,3 +102,4 @@ Set them in `config["user_center"]`
 | `enable`        | Enable user center                                                                   |
 | `db_config.type`| User center's db type.Support:`sqlite`,`mysql`                                       |
 | `db_config.dsn` | Db's connect string                                                                  |
+| `must_register` | Enable requires registration to use robots                                           |
