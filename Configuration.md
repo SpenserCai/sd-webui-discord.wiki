@@ -82,7 +82,8 @@ Set them in `config["sd_webui"]["default_setting"]`
     "steps":32,
     "sampler":"Euler",
     "sd_model_checkpoint":"sd_xl_base_1.0.safetensors [31e35c80fc]",
-    "sd_vae":""
+    "sd_vae":"",
+    "clip_skip":1
 }
 ```
 ## User Center
