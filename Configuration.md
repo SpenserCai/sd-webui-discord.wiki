@@ -55,7 +55,10 @@ Set them in `config["sd_webui"]["servers"]`:
 Set them in `config["discord"]`:
 ```json
 {
+    "app_id":"<your app id here>",
     "token":"<your token here>",
+    "client_secret":"<your client secret here>",
+    "oauth2_redirect_base_url":"http://127.0.0.1:18890",
     "server_id":"<your servers id here if empty all servers>",
     "bot_name":"SD-WEBUI-BOT",
     "bot_avatar":"https://raw.githubusercontent.com/SpenserCai/sd-webui-discord/main/res/logo.png",
@@ -63,13 +66,21 @@ Set them in `config["discord"]`:
 }
 ```
 Create a bot account on Discord and get the token. [How To Create Discord App](https://discord.com/developers/docs/getting-started).
-| Key             | Description                                                                          |
-|-----------------|--------------------------------------------------------------------------------------|
-| `token`         | Get from Discord App                                                                 |
-| `server_id`     | Get from Discord App,If set, the robot will only take effect on the specified server |
-| `bot_name`      | Customized robot name, display in the return of some commands                        |
-| `bot_avatar`    | Customized robot avatar, display in the return of some commands                      |
-| `bot_url`       | Customized robot url, display in the return of some commands                         |
+| Key                        | Description                                                                                                      |
+|----------------------------|------------------------------------------------------------------------------------------------------------------|
+| `app_id`                   | Get from Discord App                                                                                             |
+| `token`                    | Get from Discord App                                                                                             |
+| `client_secret`            | Get from Discord App                                                                                             |
+| `oauth2_redirect_base_url` | Your website url. Example:https://aigc.ngrok.io and set https://aigc.ngrok.io/api/auth on discord developer page |
+| `server_id`                | Get from Discord App,If set, the robot will only take effect on the specified server                             |
+| `bot_name`                 | Customized robot name, display in the return of some commands                                                    |
+| `bot_avatar`               | Customized robot avatar, display in the return of some commands                                                  |
+| `bot_url`                  | Customized robot url, display in the return of some commands                                                     |
+
+`app_id`, `client_secret`, `oauth2_redirect_base_url` example
+
+![image](https://github.com/SpenserCai/sd-webui-discord/assets/25168945/4cba9582-56c3-45ba-83b6-c9b74bf53fd9)
+
 
 ## Default Setting
 Set them in `config["sd_webui"]["default_setting"]`
