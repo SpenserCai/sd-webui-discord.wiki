@@ -6,7 +6,7 @@ The following is the complete configuration file template:
             {
                 "name":"webui-1",
                 "host":"127.0.0.1:7860",
-                "max_concurrent":5,
+                "max_concurrent":1,
                 "max_queue":100,
                 "max_vram":"20G"
             }
